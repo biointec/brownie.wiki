@@ -64,4 +64,5 @@ $(HOME)/i-adhore directory you would run: cmake .. -DCMAKE_INSTALL_PREFIX=$(HOME
 
 ## Running Instructions
 1. For impatient users:
-./brownie  -p $outputDir -k $kmerSize -g $FILESIZE -o $outputDir/BrownieCorrected.fastq reads100.fastq 
+
+`./brownie reads.fastq `

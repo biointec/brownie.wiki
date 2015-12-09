@@ -56,6 +56,14 @@ From this directory, run the following commands:
 
 4. make install
 
+By executing ./brownie you will see
+
+brownie: missing input read file
+
+Try 'brownie --help' for more information
+
+
+
 > A useful option to specify where cmake should install the software is
 CMAKE_INSTALL_PREFIX.  For example, to install in your local 
 $(HOME)/i-adhore directory you would run: cmake .. -DCMAKE_INSTALL_PREFIX=$(HOME)/brownie
@@ -65,4 +73,6 @@ $(HOME)/i-adhore directory you would run: cmake .. -DCMAKE_INSTALL_PREFIX=$(HOME
 ## Running Instructions
 1. For impatient users:
 
-`./brownie reads.fastq `
+`./brownie reads.fastq
+
+reads.fastq is an input file which will be cleaned by Brownie. Initial reads will be saved in reads.corr.fastq after correction in the same order.

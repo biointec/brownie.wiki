@@ -71,8 +71,36 @@ $(HOME)/i-adhore directory you would run: cmake .. -DCMAKE_INSTALL_PREFIX=$(HOME
 ***
 
 ## Running Instructions
-1. For impatient users:
+###  For impatient users:
 
 `./brownie reads.fastq
 
 reads.fastq is an input file which will be cleaned by Brownie. Initial reads will be saved in reads.corr.fastq after correction in the same order.
+
+
+***
+## Reference based error correction by Brownie
+Brownie is written in a way that Graph construction and Error correction are done in two different stages. Therefore you can make a perfect graph with a reference genome sequence which is the closest one to your read file. In this way Brownie process reference genome like a fasta read file. Since Brownie ignores automatically reads occur only once in the input file, you should duplicate your genome file first. After making perfect graph, now you can correct your read file.
+
+Tn summary, execute the following commands for reference based error correction.
+
+`cat genome.fasta genome.fasta> genome2.fasta`
+
+`./brownie -t 12 -p sillyDir -k 25 --perfectgraph genome2.fasta`
+
+`./brownie -t 12 -p sillyDir -k 25  -o BrownieCorrected.fastq initialReads.fastq`
+
+
+***
+## How to produce simulated reads file to play with Brownie
+In order to have a Illumina simulate data you can refer to this paper:
+[ART: a next-generation sequencing read simulator](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3278762/)
+
+After downloading the application you can run the following command to have reads with length 250, and coverage 100.
+
+` ./art_illumina -i genome.fasta -p -l 250 -f 100 -m 300 -s 30 -o reads250`
+
+genome.fasta is your input file which you want to produce reads based on it
+
+
+ 

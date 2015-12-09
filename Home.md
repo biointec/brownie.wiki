@@ -13,7 +13,7 @@ How to install these packages:
 
 As a root, execute the following commands:
 
-on Redhat / Fedora distributions
+**on Redhat / Fedora distributions**
 
 `* yum install cmake`
 
@@ -25,7 +25,7 @@ on Redhat / Fedora distributions
 
 `* yum install zlib-devel`
 
-on Ubuntu / Debian distributions
+**on Ubuntu / Debian distributions**
 
 `* aptitude install cmake`
 

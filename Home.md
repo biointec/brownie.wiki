@@ -98,15 +98,18 @@ By executing `./brownie --help` , it prints the help info in your screen like th
 
   `-g    --genomesize`            size of the genome [default = auto]
 
-  `-p    --pathtotmp`             path to directory to store temporary files [default = current directory]
+  `-p    --pathtotmp`             path to directory to store temporary files [default = current directory], the given directory should be exist.
 
  **[file_options]**
 
  ` -o    --output`                     output file name [default = inputfile.corr]
 
- `       --graph`                      skip read correction
 
- `       --perfectgraph`               skip read and graph correction
+ `       --perfectgraph`               skip read and graph correction, with this option Brownie builds only De bruijn graph and don't do any modification on this graph. (please look at Brownie's output files explanations)
+
+
+ `       --graph`                      skip read correction, with this option Brownie builds De bruijn graph, and modify it to remove erroneous nodes.
+
 
 **examples:**
 

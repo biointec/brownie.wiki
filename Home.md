@@ -77,6 +77,33 @@ $(HOME)/i-adhore directory you would run: cmake .. -DCMAKE_INSTALL_PREFIX=$(HOME
 
 reads.fastq is an input file which will be cleaned by Brownie. Initial reads will be saved in reads.corr.fastq after correction in the same order.
 
+ ### looking deeply into Brownie help info
+By executing `./brownie --help` , it prints the help info in your screen like this:
+
+`Usage: brownie [options] [file_options] file1 [[file_options] file2]...`
+`Corrects sequence reads in file(s)`
+
+ `[options]`
+  `-h    --help                  display help page`
+  `-i    --info                  display information page`
+  `-s    --singlestranded        enable single stranded DNA [default = false]`
+
+ `[options arg]`
+  `-k    --kmersize              kmer size [default = 31]`
+  `-t    --threads               number of threads [default = available cores]`
+  `-g    --genomesize            size of the genome [default = auto]`
+  `-p    --pathtotmp             path to directory to store temporary files [default = current directory]`
+
+ `[file_options]`
+  `-o    --output                output file name [default = inputfile.corr]`
+        `--graph         skip read correction`
+        `--perfectgraph          skip read and graph correction`
+
+ `examples:`
+  `./brownie inputA.fastq`
+  `./brownie -k 29 -t 4 -g 2800000 -o outputA.fasta inputA.fasta -o outputB.fasta inputB.fastq`
+
+
 
 ***
 ## Reference based error correction by Brownie

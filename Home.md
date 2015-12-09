@@ -73,7 +73,7 @@ $(HOME)/i-adhore directory you would run: cmake .. -DCMAKE_INSTALL_PREFIX=$(HOME
 ## Running Instructions
 ###  For impatient users:
 
-`./brownie reads.fastq
+`./brownie reads.fastq`
 
 reads.fastq is an input file which will be cleaned by Brownie. Initial reads will be saved in reads.corr.fastq after correction in the same order.
 ### Looking deeply into Brownie help info
@@ -88,11 +88,11 @@ By executing `./brownie --help` , it prints the help info in your screen like th
 
   `-i    --info`                  display information page
 
-  `-s    --singlestranded`        enable single stranded DNA [default = false]
+  `-s    --singlestranded`        enable single stranded DNA [default = false], we assume sequence data are double stranded by default, you should specify explicitly by this command if you have a single strand input data.
 
  **[options arg]**
 
-  `-k    --kmersize`              kmer size [default = 31]
+  `-k    --kmersize`              kmer size [default = 31], optional parameter in range of 9 to 31, and only odd numbers are allowed. To have a bigger kmer size change this line of code `add_definitions("-DMAXKMERLENGTH=31")` in `CMakeLists.txt` file to for instance `add_definitions("-DMAXKMERLENGTH=63")` if your kmer size is less than 64.
 
   `-t    --threads`               number of threads [default = available cores]
 

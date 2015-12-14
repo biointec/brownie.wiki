@@ -6,7 +6,7 @@ Welcome to the brownie wiki page!
 ## prerequisites
 
 This package requires a number of packages to be install on your system.
-Required: CMake; GNU Scientific Library (GSL); Google's Sparsehash; LAPACK
+Required: CMake; GNU Scientific Library (GSL); Google's Sparsehash; 
 Optional: ZLIB; Googletest Unit Testing
 
 How to install these packages:
@@ -21,9 +21,7 @@ As a root, execute the following commands:
 
 `* yum install gsl-devel`
 
-`* yum install lapack-devel`
-
-`* yum install zlib-devel`
+`* yum install zlib-devel` optional 
 
 **on Ubuntu / Debian distributions**
 
@@ -33,9 +31,7 @@ As a root, execute the following commands:
 
 `* aptitude install libgsl0-dev`
 
-`* aptitude install liblapack-dev`
-
-`* aptitude install libghc-zlib-dev`
+`* aptitude install libghc-zlib-dev` optional
 
 ***
 ## Installation

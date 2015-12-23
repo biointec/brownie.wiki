@@ -111,7 +111,7 @@ By executing `./brownie --help` , it prints the help info in your screen like th
 
   `./brownie inputA.fastq`
 
-  `./brownie -k 29 -t 4 -g 2800000 -o outputA.fasta inputA.fasta -o outputB.fasta inputB.fastq`
+  `./brownie -k 29 -t 4 -o outputA.fasta inputA.fasta -o outputB.fasta inputB.fastq`
 
 ***
 ## Reference based error correction by Brownie

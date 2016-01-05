@@ -6,7 +6,7 @@ Welcome to the brownie wiki page!
 ## prerequisites
 
 This package requires a number of packages to be install on your system.
-Required: CMake; GNU Scientific Library (GSL); Google's Sparsehash; 
+Required: CMake; GNU Scientific Library (GSL); Google's Sparsehash; gcc (GCC 4.7 or a more recent version)
 Optional: ZLIB; Googletest Unit Testing
 
 How to install these packages:

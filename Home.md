@@ -1,12 +1,12 @@
 # Getting Started
-Welcome to the brownie wiki page!
+Welcome to the Brownie wiki page!
 
 ***
 
 ## prerequisites
 
 This package requires a number of packages to be install on your system.
-Required: CMake; GNU Scientific Library (GSL); Google's Sparsehash; gcc (GCC 4.7 or a more recent version)
+Required: CMake; Google's Sparsehash; gcc (GCC 4.7 or a more recent version)
 Optional: ZLIB; Googletest Unit Testing
 
 How to install these packages:
@@ -19,9 +19,7 @@ As a root, execute the following commands:
 
 `* yum install sparsehash-devel`
 
-`* yum install gsl-devel`
-
-`* yum install zlib-devel` optional 
+`* yum install zlib-devel` (optional)
 
 **on Ubuntu / Debian distributions**
 
@@ -29,9 +27,7 @@ As a root, execute the following commands:
 
 `* aptitude install libsparsehash-dev`
 
-`* aptitude install libgsl0-dev`
-
-`* aptitude install libghc-zlib-dev` optional
+`* aptitude install libghc-zlib-dev` (optional)
 
 ***
 ## Installation
@@ -71,7 +67,7 @@ $(HOME)/i-adhore directory you would run: cmake .. -DCMAKE_INSTALL_PREFIX=$(HOME
 
 `./brownie reads.fastq`
 
-reads.fastq is an input file which will be cleaned by Brownie. Initial reads will be saved in reads.corr.fastq after correction in the same order.
+reads.fastq is an input file which will be cleaned by Brownie. Initial reads will be stored in reads.corr.fastq after correction in the same order.
 ### Looking deeply into Brownie help info
 By executing `./brownie --help` , it prints the help info in your screen like this:
 
